@@ -1,0 +1,5 @@
+Configure dask.distributed.Client and LocalCluster.
+Submit genome chunks as independent alignment tasks.
+Gather and combine off-target matches from workers.
+Add configurable worker and thread counts.
+Preserve genomic offsets when processing chunks.
