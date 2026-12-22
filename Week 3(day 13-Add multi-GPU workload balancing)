@@ -1,0 +1,5 @@
+Detect available Nvidia GPUs.
+Create one Dask worker per GPU.
+Assign workers using CUDA_VISIBLE_DEVICES.
+Balance genomic chunks across GPU workers.
+Provide CPU or single-GPU fallback when multiple GPUs are unavailable.
